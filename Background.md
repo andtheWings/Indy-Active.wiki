@@ -1,0 +1,11 @@
+## About Me:
+
+Hi, I'm Dan--a pediatric resident physician in Indianapolis, IN. Although recently transplanted, I have rapidly fallen in love with this city. One of my major passions is bicycling as a daily mode of transportation. I feel deeply privileged to live in the central downtown area that's criss-crossed by the Indianapolis Cultural Trail. Commuting along its path to work each day, I'm regularly staggered by its natural beauty, practical utility, and culturally enriching artworks. My dream is for more youth in this massive city to enjoy safe access to the benefits of such infrastructure.
+
+## How I Chose this Project:
+
+If you are also someone who struggles to focus a wide breadth of interests onto tangible, actionable goals, you might find it helpful to read through the process by which I came to this idea. In retrospect, it makes sense that I would channel a natural passion for bicycling into my work as a pediatrician, but when I started to develop a project of focus for residency, I had not yet made this connection. As a starting point, I decided that I wanted to work upstream from the health problems I face on a daily basis in the clinic/hospital. I love that my job enables regular face-to-face contact with children. Playing witness to their resilience is a gift. However, I can't help but feel limited by the tools in my kit as a physician. So many health issues are shaped by the external environmental factors and behavioral choices out in the community that can't be fixed with a prescription for an inhaler. In order to sustain my hope and sense of self-efficacy, I need to be involved out in the non-medical spaces where the typical child spends 99.9% of her time.
+
+### The Spreadsheet
+
+As a first step, I used the [County Health Rankings program](http://www.countyhealthrankings.org/explore-health-rankings/measures-data-sources/county-health-rankings-model) to identify health challenges with which Indy particularly struggles. Scrolling through the summary statistics, one sees that there a whole lot of pertinent factors to choose from in our county. As a means of narrowing the list, I compiled a spreadsheet that compares Indy to its peers in the surrounding Midwestern region such as St. Louis, Chicago, and Detroit.
