@@ -1,1 +1,0 @@
-[Indianapolis Regional Transportation Improvement Program (IRTIP)](https://mitip.indympo.org/#): Database of planned infrastructure projects in Central Indiana including interactive map
